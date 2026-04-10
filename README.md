@@ -1,67 +1,50 @@
-# Calculadora de Unidades
+# UMAYOR-NQBT1003-Proyecto
 
-Este proyecto es una **calculadora de conversión de unidades de medida** desarrollada con **Next.js** y **Tailwind CSS**. Permite convertir entre diferentes unidades de medida como masa, volumen, distancia, densidad, presión, tiempo, fuerza y energía.
+Proyecto web para **NQBT1003** desarrollado con **Next.js**, orientado a la conversión entre distintas unidades de medida. El contenido visible sugiere una calculadora académica o de apoyo para ejercicios.
 
-## Características
+## Qué contiene
 
-- Conversión entre múltiples unidades de medida.
-- Interfaz de usuario moderna y responsiva.
-- Soporte para temas claro y oscuro.
-- Tabla de conversiones con valores en notación decimal y científica.
+- **app/page.tsx**: lógica principal de la interfaz y de las conversiones.
+- **app/layout.tsx** y **app/globals.css**: estructura y estilos base.
+- **components/**: componentes auxiliares de la interfaz.
+- **hooks/**: hooks reutilizables.
+- **lib/utils.ts**: utilidades del proyecto.
+- **public/**: recursos estáticos e imágenes de marcador.
+- **package.json**: scripts y dependencias.
+- **tailwind.config.ts**, `postcss.config.mjs`, `next.config.mjs`, `tsconfig.json`: configuración del entorno.
 
-## Tecnologías utilizadas
+## Qué hace la aplicación
 
-- **Next.js**: Framework de React para aplicaciones web.
-- **Tailwind CSS**: Framework de utilidades CSS para estilos rápidos y consistentes.
-- **Radix UI**: Componentes accesibles y personalizables.
-- **Lucide Icons**: Iconos SVG modernos y personalizables.
-- **v0.dev**: Generación de la interfaz grafica.
+Según `app/page.tsx`, el proyecto permite convertir entre unidades de:
 
-## Instalación
+- masa,
+- volumen,
+- distancia,
+- densidad,
+- presión,
+- tiempo,
+- fuerza,
+- energía.
 
-1. Si no tienes `pnpm` instalado, instálalo globalmente con:
+La interfaz está construida con componentes React y estilos basados en Tailwind.
 
-   ```bash
-   npm install -g pnpm
-   ```
+## Cómo ejecutarlo
 
-2. Clona este repositorio:
+Se recomienda usar **pnpm**, porque el repositorio incluye `pnpm-lock.yaml`.
 
-   ```bash
-   git clone https://github.com/bastianmarin/Next-Calculadora-Quimica.git
-   cd Next-Calculadora-Quimica
-   ```
+```bash
+pnpm install
+pnpm dev
+```
 
-3. Instala las dependencias usando `pnpm`:
+Luego abrir `http://localhost:3000` en el navegador.
 
-   ```bash
-   pnpm install
-   ```
+Si no tienes `pnpm`, puedes instalarlo con:
 
-4. Inicia el servidor de desarrollo:
+```bash
+npm install -g pnpm
+```
 
-   ```bash
-   pnpm dev
-   ```
+## Observaciones
 
-5. Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
-
-## Uso
-
-1. Selecciona el tipo de medida (masa, volumen, distancia, etc.) desde la barra lateral.
-2. Ingresa un valor en el campo de entrada.
-3. Selecciona las unidades de origen y destino.
-4. Visualiza el resultado de la conversión y la tabla de conversiones.
-
-## Personalización
-
-- **Temas**: Puedes personalizar los colores y estilos en el archivo `tailwind.config.ts`.
-- **Unidades de medida**: Las unidades y factores de conversión están definidos en `app/page.tsx`.
-
-## Contribución
-
-¡Las contribuciones son bienvenidas! Si encuentras un problema o tienes una idea para mejorar el proyecto, abre un issue o envía un pull request.
-
-## Licencia
-
-Este proyecto está bajo la licencia MIT. Consulta el archivo `LICENSE` para más detalles.
+Ya existía un README en el repositorio, pero este fue reemplazado por una versión más alineada con el nombre actual del proyecto y con el contenido real presente en la estructura.
